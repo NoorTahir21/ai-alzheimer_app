@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955091739172",
+    "project_id": "alzheimermemoryapp-4d5a3",
+    "storage_bucket": "alzheimermemoryapp-4d5a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955091739172:android:ebdb08e9ba4ef350802eb1",
+        "android_client_info": {
+          "package_name": "com.example.alzheimer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGLbdy4LZhMIk3FfLBC6av4ZgcSYombbs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
